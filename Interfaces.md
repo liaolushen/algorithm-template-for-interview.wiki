@@ -4,7 +4,7 @@ Reference:
 - [Algs4 Wishlist](https://algs4.cs.princeton.edu/code/wishlist.txt)
 - [KyoPro](https://drive.google.com/open?id=109o0ra4syS3PFSEEGs2v2ARunfW1mBJ-)
 ## Sorting
-Record process within bracket: `Bubble [Py3/C++99/Java9]`
+Record process within bracket: `Bubble [C++ 99(with link to file)/Java 9]`
 - Bubble
 - Insertion
 - Selection
